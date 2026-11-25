@@ -29,7 +29,7 @@ impl HttpServer {
     ) -> anyhow::Result<Self> {
         let listener = TcpListener::bind(&config.listen_address)
             .await
-            .with_context(|| format!("failed to listen on address '{}'", &config.listen_address))?;
+            .with_context(|| format!("failed to listen on address '{}'", config.listen_address))?;
         let local_addr = listener
             .local_addr()
             .context("failed to get local address")?;
