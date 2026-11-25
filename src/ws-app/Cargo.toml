@@ -16,7 +16,13 @@ doctest = false
 [dependencies]
 anyhow = "1.0.102"
 axum = { version = "0.8.9", features = ["macros"] }
-sqlx = { version = "0.8.6", features = ["runtime-tokio", "tls-native-tls", "postgres", "uuid"] }
+sqlx = { version = "0.8.6", features = [
+    "runtime-tokio",
+    "tls-native-tls",
+    "postgres",
+    "uuid",
+    "chrono",
+] }
 thiserror = "2.0.18"
 tokio = { version = "1.52.1", features = ["full"] }
 tracing = "0.1.44"
